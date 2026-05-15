@@ -109,20 +109,6 @@ npm run test:ui
 ```bash
 npm run report
 ```
-
-## GitHub Upload Commands
-
-```bash
-git init
-git add .
-git commit -m "Add SauceDemo Playwright testing framework"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/saucedemo-playwright-ts.git
-git push -u origin main
-```
-
-Replace `YOUR_USERNAME` with your GitHub username.
-
 ## Notes
 
 The project uses `global-setup.ts` to log in once and save browser state in `storage/auth.json`. This satisfies the requirement that authenticated tests should not log in repeatedly before every test case. The login tests override storage state so they can test the login page normally.
